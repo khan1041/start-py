@@ -1,10 +1,13 @@
 
+ticket_cost=[10,20,20,30,40]
 
-friends = ["Rahim", "Karim", "Sadia", "Nayeem", "Mim"]
-for firend in friends:
-    if firend == "Karim":
-        print(f"{firend} is my best friend.")
+allproduct=list(map(lambda cost: cost-0.5,ticket_cost))
 
-    else:
-        print("Hello " + firend)
+print(allproduct)
+
+
+
+
+
+
 
