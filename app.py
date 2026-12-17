@@ -27,6 +27,7 @@ def calculate_order_logic(
 
     final_total = round(after_discount + shipping_fee, 2)
 
+
     return {
         "item_name": item_name,
         "subtotal": subtotal,
